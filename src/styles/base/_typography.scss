@@ -1,0 +1,52 @@
+@use "../abstracts" as *;
+
+// Exact v2 Editorial Typography Hierarchy (Preserved)
+h1,
+h2,
+h3,
+h4 {
+  font-family: $font-display;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  color: $color-chrome;
+}
+
+.editorial-serif {
+  font-family: $font-serif;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: $color-ice;
+}
+
+.display-xl {
+  font-size: fluid(40, 88);
+  font-weight: 500;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
+}
+
+.display-lg {
+  font-size: fluid(32, 62);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.display-md {
+  font-size: fluid(24, 36);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.body-lead {
+  font-size: fluid(17, 21);
+  line-height: 1.56;
+  color: $color-silver-bright;
+  letter-spacing: -0.01em;
+}
+
+.mono-kicker {
+  @include mono-kicker;
+}

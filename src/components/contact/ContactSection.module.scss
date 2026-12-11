@@ -1,0 +1,113 @@
+@use "../../styles/abstracts" as *;
+
+.grid {
+  display: grid;
+  gap: fluid(32, 56);
+  align-items: end;
+
+  @include respond-up($bp-lg) {
+    grid-template-columns: minmax(0, 1.25fr) minmax(290px, 0.75fr);
+  }
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.status {
+  @include mono-kicker;
+  color: $color-ice;
+}
+
+.note {
+  font-size: 1rem;
+  color: $color-silver-bright;
+  max-width: 50ch;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.4rem;
+}
+
+.emailBtn {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.35rem;
+  background: $color-chrome;
+  color: $color-void;
+  font-family: $font-mono;
+  font-size: 0.8rem;
+}
+
+.copyBtn {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.9rem 1.05rem;
+  background: transparent;
+  border: 1px solid $color-hairline-strong;
+  color: $color-chrome;
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $color-ice;
+    color: $color-ice;
+  }
+}
+
+.channels ul {
+  border-top: 1px solid $color-hairline;
+}
+
+.channelRow {
+  @include focus-ring;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 0.95rem;
+  border-bottom: 1px solid $color-hairline;
+  color: $color-silver;
+  transition: color $duration-fast $ease-editorial;
+
+  &:hover {
+    color: $color-ice;
+  }
+}
+
+.channelLabel {
+  display: block;
+  font-family: $font-display;
+  font-size: 1.05rem;
+  color: $color-chrome;
+}
+
+.channelHandle {
+  display: block;
+  font-family: $font-mono;
+  font-size: 0.72rem;
+  color: $color-silver;
+}
+
+.signature {
+  margin-top: fluid(52, 88);
+  padding-top: fluid(20, 32);
+  border-top: 1px solid $color-hairline;
+  font-family: $font-display;
+  font-size: fluid(42, 124);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.055em;
+  @include chrome-text-gradient;
+  user-select: none;
+}

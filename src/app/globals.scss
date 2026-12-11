@@ -1,0 +1,45 @@
+@use "../styles/abstracts" as *;
+@use "../styles/base/reset";
+@use "../styles/base/typography";
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 999;
+  padding: 0.75rem 1.25rem;
+  background: $color-chrome;
+  color: $color-void;
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: top $duration-fast $ease-editorial;
+
+  &:focus {
+    top: 1rem;
+    outline: 2px solid $color-ice;
+    outline-offset: 2px;
+  }
+}
+
+.split-line-mask {
+  overflow: hidden;
+  display: block;
+}

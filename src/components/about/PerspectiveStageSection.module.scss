@@ -1,0 +1,155 @@
+@use "../../styles/abstracts" as *;
+
+.introGrid {
+  display: grid;
+  gap: fluid(24, 56);
+  margin-bottom: fluid(48, 84);
+  align-items: end;
+
+  @include respond-up($bp-lg) {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  }
+}
+
+.stageFrame {
+  display: grid;
+  border: 1px solid $color-hairline;
+  background: rgba(9, 11, 15, 0.72);
+
+  @include respond-up($bp-lg) {
+    grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
+  }
+}
+
+.stageLeft {
+  padding: fluid(24, 44);
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.stageMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.counter {
+  @include mono-kicker;
+  color: $color-ice;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.tabBtn {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.05rem;
+  border: 1px solid $color-hairline-strong;
+  background: transparent;
+  font-family: $font-display;
+  font-size: 0.94rem;
+  color: $color-silver;
+  cursor: pointer;
+  transition: background $duration-fast $ease-editorial, color $duration-fast $ease-editorial,
+    border-color $duration-fast $ease-editorial;
+
+  &:hover {
+    color: $color-chrome;
+    border-color: $color-chrome;
+  }
+}
+
+.tabBtnActive {
+  background: $color-chrome;
+  color: $color-void !important;
+  border-color: $color-chrome !important;
+}
+
+.monolithWord {
+  font-family: $font-display;
+  font-size: fluid(42, 86);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  @include chrome-text-gradient;
+}
+
+.detailBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.desc {
+  font-size: 0.98rem;
+  color: $color-silver-bright;
+  max-width: 50ch;
+}
+
+.stepStrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-block: 1rem;
+  border-block: 1px solid $color-hairline;
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+
+    span {
+      font-family: $font-mono;
+      font-size: 0.7rem;
+      color: $color-ice;
+    }
+
+    strong {
+      font-family: $font-display;
+      font-weight: 500;
+      font-size: 0.92rem;
+      color: $color-chrome;
+    }
+  }
+}
+
+.proof {
+  font-size: 0.87rem;
+  color: $color-silver;
+}
+
+.stageRight {
+  position: relative;
+  min-height: 320px;
+  border-top: 1px solid $color-hairline;
+  background: radial-gradient(circle at 50% 50%, rgba(169, 201, 218, 0.08) 0%, transparent 66%);
+
+  @include respond-up($bp-lg) {
+    min-height: 460px;
+    border-top: 0;
+    border-left: 1px solid $color-hairline;
+  }
+}
+
+.canvasBox {
+  position: absolute;
+  inset: 0;
+}
+
+.canvasHint {
+  position: absolute;
+  right: 1.15rem;
+  bottom: 1rem;
+  @include mono-kicker;
+  font-size: 0.62rem;
+  opacity: 0.65;
+  pointer-events: none;
+}

@@ -1,0 +1,159 @@
+@use "../../styles/abstracts" as *;
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: stretch;
+  padding-top: calc(#{$nav-height} + fluid(28, 48));
+  padding-bottom: fluid(36, 56);
+  overflow: clip;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: $z-webgl;
+  pointer-events: none;
+}
+
+.ambientGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    55% 48% at 50% 42%,
+    rgba(169, 201, 218, 0.085) 0%,
+    transparent 70%
+  );
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  opacity: 0.72;
+}
+
+.container {
+  @include container;
+  position: relative;
+  z-index: $z-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: fluid(36, 56);
+}
+
+.topMeta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid $color-hairline;
+}
+
+.kicker {
+  @include mono-kicker;
+  color: $color-ice;
+}
+
+.location {
+  @include mono-kicker;
+}
+
+.mainStage {
+  display: flex;
+  flex-direction: column;
+  gap: fluid(28, 44);
+  margin-block: auto;
+}
+
+.monolithName {
+  display: flex;
+  flex-direction: column;
+  font-family: $font-display;
+  font-size: fluid(54, 144);
+  font-weight: 600;
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+}
+
+.lineOne {
+  @include chrome-text-gradient;
+}
+
+.lineTwo {
+  color: $color-chrome;
+  padding-left: clamp(0rem, 5vw, 4.75rem);
+}
+
+.bottomSplit {
+  display: grid;
+  gap: fluid(24, 48);
+  align-items: end;
+
+  @include respond-up($bp-lg) {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+}
+
+.copyCol {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.statement {
+  font-family: $font-display;
+  font-size: fluid(23, 38);
+  line-height: 1.16;
+  letter-spacing: -0.03em;
+  color: $color-chrome;
+  max-width: 24ch;
+}
+
+.subnote {
+  font-size: 0.96rem;
+  color: $color-silver;
+  max-width: 54ch;
+}
+
+.ctaCol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+
+  @include respond-up($bp-lg) {
+    justify-content: flex-end;
+  }
+}
+
+.metricsRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid $color-hairline;
+}
+
+.metricItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+
+  dt {
+    font-family: $font-display;
+    font-size: fluid(28, 40);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    @include chrome-text-gradient;
+  }
+
+  dd {
+    font-size: 0.85rem;
+    color: $color-silver;
+    line-height: 1.4;
+  }
+}

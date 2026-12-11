@@ -1,0 +1,96 @@
+@use "../../styles/abstracts" as *;
+
+.root {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.viewport {
+  display: inline-grid;
+  overflow: hidden;
+  line-height: 1.15;
+}
+
+.primaryText,
+.cloneText {
+  grid-area: 1 / 1;
+  transition: transform 420ms $ease-editorial;
+  will-change: transform;
+}
+
+.cloneText {
+  transform: translateY(115%);
+}
+
+.suffix {
+  display: inline-flex;
+  align-items: center;
+  transition: transform 380ms $ease-editorial;
+}
+
+.root:hover,
+.root:focus-visible {
+  .primaryText {
+    transform: translateY(-115%);
+  }
+
+  .cloneText {
+    transform: translateY(0%);
+  }
+
+  .suffix {
+    transform: translate(2px, -2px);
+  }
+}
+
+.primary {
+  padding: 0.9rem 1.55rem;
+  background: $color-chrome;
+  color: $color-void;
+  font-family: $font-display;
+  font-weight: 500;
+  font-size: 0.94rem;
+  border: 1px solid $color-chrome;
+}
+
+.outline {
+  padding: 0.9rem 1.55rem;
+  background: transparent;
+  color: $color-chrome;
+  font-family: $font-display;
+  font-weight: 500;
+  font-size: 0.94rem;
+  border: 1px solid $color-hairline-strong;
+  transition: border-color $duration-fast $ease-editorial, color $duration-fast $ease-editorial;
+
+  &:hover {
+    border-color: $color-ice;
+    color: $color-ice;
+  }
+}
+
+.nav {
+  font-family: $font-display;
+  font-size: 0.9rem;
+  color: $color-silver;
+  padding-block: 0.25rem;
+  transition: color $duration-fast $ease-editorial;
+
+  &:hover,
+  &.active {
+    color: $color-chrome;
+  }
+}
+
+.inline {
+  font-family: $font-mono;
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $color-ice;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid rgba(169, 201, 218, 0.35);
+}

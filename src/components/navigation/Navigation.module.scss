@@ -1,0 +1,187 @@
+@use "../../styles/abstracts" as *;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: $z-nav;
+  background: rgba(5, 6, 8, 0.84);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid $color-hairline;
+}
+
+.inner {
+  @include container;
+  height: $nav-height;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.leftCluster {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.telemetry {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-width: 155px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: $color-ice;
+  flex-shrink: 0;
+}
+
+.telemetryText {
+  @include mono-kicker;
+  color: $color-chrome;
+  font-size: 0.69rem;
+  white-space: nowrap;
+}
+
+.motionBtn {
+  @include focus-ring;
+  font-family: $font-mono;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  padding: 0.32rem 0.62rem;
+  border: 1px solid $color-hairline-strong;
+  background: transparent;
+  color: $color-silver-bright;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $color-ice;
+    color: $color-ice;
+  }
+}
+
+.navList {
+  display: none;
+  align-items: center;
+  gap: 1.75rem;
+
+  @include respond-up($bp-md) {
+    display: flex;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.talkCta {
+  display: none !important;
+  padding: 0.5rem 1.05rem !important;
+  font-size: 0.84rem !important;
+
+  @include respond-up($bp-md) {
+    display: inline-flex !important;
+  }
+}
+
+.menuButton {
+  @include focus-ring;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: transparent;
+  border: 1px solid $color-hairline-strong;
+  color: $color-chrome;
+  cursor: pointer;
+
+  @include respond-up($bp-md) {
+    display: none;
+  }
+}
+
+.progressTrack {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+}
+
+.progressFill {
+  height: 100%;
+  width: 100%;
+  transform-origin: left center;
+  background: linear-gradient(90deg, $color-chrome 0%, $color-ice 100%);
+  will-change: transform;
+}
+
+.drawer {
+  position: fixed;
+  inset: $nav-height 0 0 0;
+  z-index: $z-drawer;
+  background: rgba(5, 6, 8, 0.98);
+  padding: 2rem $gutter-mobile;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-8px);
+  transition: opacity $duration-fast $ease-editorial, transform $duration-fast $ease-editorial;
+
+  @include respond-up($bp-md) {
+    display: none;
+  }
+}
+
+.drawerOpen {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.drawerList {
+  display: grid;
+  gap: 0.35rem;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.drawerLink {
+  @include focus-ring;
+  display: grid;
+  grid-template-columns: 38px 1fr auto;
+  align-items: baseline;
+  padding: 0.95rem 0.25rem;
+  border-bottom: 1px solid $color-hairline;
+  color: $color-silver;
+
+  &:hover,
+  &.drawerLinkActive {
+    color: $color-chrome;
+  }
+}
+
+.drawerIndex {
+  font-family: $font-mono;
+  font-size: 0.76rem;
+  color: $color-ice;
+}
+
+.drawerLabel {
+  font-family: $font-display;
+  font-size: 1.45rem;
+  letter-spacing: -0.03em;
+}
+
+.drawerSub {
+  @include mono-kicker;
+  font-size: 0.64rem;
+}

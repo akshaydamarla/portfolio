@@ -1,0 +1,14 @@
+@use "sass:math";
+
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+
+@function fluid($min-px, $max-px, $min-vw: 375, $max-vw: 1440) {
+  $min-rem: rem($min-px);
+  $max-rem: rem($max-px);
+  $slope: math.div($max-px - $min-px, $max-vw - $min-vw);
+  $y-intercept: rem($min-px - $slope * $min-vw);
+  $vw-val: $slope * 100vw;
+  @return clamp(#{$min-rem}, #{$y-intercept} + #{$vw-val}, #{$max-rem});
+}

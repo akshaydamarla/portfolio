@@ -1,0 +1,42 @@
+@use "../../styles/abstracts" as *;
+
+.footer {
+  position: relative;
+  z-index: $z-content;
+  border-top: 1px solid $color-hairline;
+  padding-block: 1.85rem;
+}
+
+.inner {
+  @include container;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  justify-content: space-between;
+
+  @include respond-up($bp-md) {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.copy {
+  @include mono-kicker;
+  font-size: 0.67rem;
+}
+
+.docs {
+  display: flex;
+  gap: 1.25rem;
+
+  a {
+    @include focus-ring;
+    font-family: $font-mono;
+    font-size: 0.72rem;
+    color: $color-silver;
+
+    &:hover {
+      color: $color-ice;
+    }
+  }
+}

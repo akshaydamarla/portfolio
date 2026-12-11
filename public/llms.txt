@@ -1,0 +1,45 @@
+# Akshay Damarla
+
+> Product-minded Computer Science undergraduate, Java Backend & Full-Stack Developer at KL University (2024–2028), pursuing B.Tech CSE with Honors in Generative AI & Machine Learning (CGPA: 9.69/10).
+
+## Identity
+- Public Name: Akshay Damarla
+- Full Name: Damarla Akshaya Naga Sai Kalyan
+- Focus Areas: Product-Minded Software Engineering, Java Backend & Full-Stack Development, Cloud Foundations, Continuous Learning & Knowledge Sharing
+- Education: B.Tech CSE, KL University (2024–2028), Honors in Generative AI & ML
+- Academic Standing: 9.69/10 CGPA; Ranked 3rd Academic Topper university-wide (2024–2025, 9.91 CGPA)
+- Availability: Open to Full-Stack, Java Backend, Software Engineering, and Cloud Engineering internships & entry-level roles
+
+## Technical Expertise
+- Languages: Java, SQL, C
+- Backend: Spring Boot, Spring Security, JWT Authentication, REST APIs, Spring Data JPA, RBAC, Spring Cloud / Eureka exposure
+- Frontend: React.js, HTML, CSS, Vite, Axios, React Router
+- Databases: MySQL, PostgreSQL, Flyway
+- Cloud & Deployment: AWS (EC2, S3, RDS), Vercel, Render
+- Fundamentals & Tools: Data Structures & Algorithms (385+ LeetCode, 500+ total solved), OOP, API Design, Git, GitHub, Postman, Maven
+
+## Featured Projects
+- [Student Portfolio Platform](/projects/student-portfolio-platform.md): Completed & deployed (Dec 2025 – Feb 2026). Multi-role platform (Student, Admin, Recruiter) built with Spring Boot, Spring Security, JWT, MySQL, React, AWS (migrated to Render + Vercel for cost optimization). Akshay owned backend architecture, JWT/RBAC, MySQL schema, and deployment; a teammate contributed to the React frontend. Used by 10+ users.
+- [CodeVersus](/projects/codeversus.md): In development. 1v1 competitive DSA platform using Java, Spring Boot, Spring Data JPA, PostgreSQL, and Flyway (React + TypeScript planned). Backend problem catalogue and initial APIs are in progress; matchmaking, WebSockets, code judging, and frontend are planned milestones. Repo: https://github.com/akshaydamarla/CodeVersus
+- Multi-Tenant E-Commerce Marketplace: Ongoing academic Service-Oriented Architecture project (Eureka, API Gateway, User/Product/Order/Vendor services, PostgreSQL, JWT, React/Vite). Repo: https://github.com/akshaydamarla/MultiTenantEcommerce
+- Virtual Career Fair (Sep 2025): Academic team project where Akshay served as Team Lead.
+
+## Certifications
+- AWS Certified Cloud Practitioner (CLF-C02), Amazon Web Services (May 2026)
+- NPTEL Design and Analysis of Algorithms — Elite, 61% (March 2026)
+- NPTEL Introduction to Machine Learning — Elite, 67% (November 2025)
+- Google Cloud Skill Badge: Prompt Design in Vertex AI (May 2026)
+- Google Cloud Skill Badge: Inspect Rich Documents with Gemini Multimodality and Multimodal RAG (May 2026)
+- AWS Academy Graduate – Cloud Foundations (March 2026)
+- Automation Anywhere Essentials Automation Certification – 2024 (February 2026)
+
+## Machine-Readable Pages
+- [Detailed Profile](/about.md)
+- [Student Portfolio Platform Case Study](/projects/student-portfolio-platform.md)
+- [CodeVersus Engineering Notes](/projects/codeversus.md)
+
+## Public Profiles & Contact
+- Email: 2400030175cse1@gmail.com
+- LinkedIn: https://www.linkedin.com/in/akshaydamarla/
+- GitHub: https://github.com/akshaydamarla
+- LeetCode: https://leetcode.com/u/klu2400030175/

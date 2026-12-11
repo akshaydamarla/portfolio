@@ -1,0 +1,38 @@
+{
+  "name": "akshay-damarla-portfolio",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Forged in Logic — Minimal editorial portfolio of Akshay Damarla with interactive architectural 3D stages.",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "analyze": "ANALYZE=true next build"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "animejs": "^3.2.2",
+    "gsap": "^3.13.0",
+    "lenis": "^1.2.3",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.172.0",
+    "web-vitals": "^4.2.4"
+  },
+  "devDependencies": {
+    "@next/bundle-analyzer": "^15.2.4",
+    "@types/animejs": "^3.1.12",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.4",
+    "@types/three": "^0.172.0",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^15.2.4",
+    "sass": "^1.85.0",
+    "typescript": "^5.7.3"
+  }
+}

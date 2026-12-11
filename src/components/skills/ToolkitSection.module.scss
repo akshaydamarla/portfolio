@@ -1,0 +1,44 @@
+@use "../../styles/abstracts" as *;
+
+.header {
+  margin-bottom: fluid(32, 52);
+}
+
+.specList {
+  border-top: 1px solid $color-hairline;
+}
+
+.specRow {
+  display: grid;
+  gap: 0.6rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid $color-hairline;
+  align-items: baseline;
+
+  @include respond-up($bp-md) {
+    grid-template-columns: 280px minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+.specKey {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  font-family: $font-display;
+  font-size: 1.12rem;
+  color: $color-chrome;
+}
+
+.code {
+  font-family: $font-mono;
+  font-size: 0.72rem;
+  color: $color-ice;
+}
+
+.specVal {
+  font-family: $font-mono;
+  font-size: 0.82rem;
+  color: $color-silver-bright;
+  line-height: 1.7;
+}

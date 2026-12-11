@@ -1,0 +1,41 @@
+// Minimal Editorial Chrome Noir Palette (Breathable, High-Contrast, Zero Clutter)
+$color-void: #050608;
+$color-obsidian: #090b0f;
+$color-carbon: #0f1217;
+$color-carbon-hover: #141820;
+$color-hairline: rgba(240, 244, 247, 0.1);
+$color-hairline-strong: rgba(240, 244, 247, 0.22);
+$color-silver: #97a1ab;
+$color-silver-bright: #c5ced6;
+$color-chrome: #f0f4f7;
+$color-ice: #a9c9da;
+
+// Preserved Editorial Typography System (next/font variables)
+$font-display: var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+$font-serif: var(--font-instrument-serif), Georgia, serif;
+$font-body: var(--font-inter), system-ui, -apple-system, sans-serif;
+$font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+// Minimal Layout Geometry
+$container-max: 1280px;
+$gutter-desktop: 3.5rem;
+$gutter-tablet: 2rem;
+$gutter-mobile: 1.25rem;
+$nav-height: 70px;
+
+// Breakpoints
+$bp-sm: 640px;
+$bp-md: 860px;
+$bp-lg: 1100px;
+
+// Motion Tokens
+$ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+$duration-fast: 220ms;
+$duration-base: 440ms;
+
+// Z-index Layers
+$z-webgl: 1;
+$z-content: 10;
+$z-nav: 100;
+$z-drawer: 120;
+$z-curtain: 200;
